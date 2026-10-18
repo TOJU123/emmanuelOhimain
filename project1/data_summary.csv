@@ -1,0 +1,4 @@
+"split","raw_rows","clean_rows","removed_for_missing_continuous_weather"
+"Training",90189,86598,3591
+"Validation",18204,17226,978
+"Test",16407,15849,558

@@ -1,0 +1,4 @@
+"product","model","dataset","RMSE","MAE","R_squared"
+"Product 45","Pruned decision tree","Validation",31.680276051599,28.3527499724711,0.0122401081607503
+"Product 9","Linear regression","Validation",41.1219963327287,30.146461441502,0.0125200296678074
+"Product 5","Linear regression","Validation",28.1583405296786,22.7852654792289,-0.0186904844862363
