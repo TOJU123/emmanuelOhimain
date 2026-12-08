@@ -6,7 +6,7 @@ from docx.enum.text import WD_ALIGN_PARAGRAPH
 from docx.shared import Inches, Pt
 
 
-BASE = Path(r"C:\Users\etohi\OneDrive\Documents\toju final version")
+BASE = Path(__file__).resolve().parent
 REPORT = BASE / "Project 1 Weather Effects Final Report.docx"
 
 
