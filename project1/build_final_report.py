@@ -7,8 +7,8 @@ from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 import csv
 
-ROOT = Path(r"C:\Users\etohi\Documents\Codex\2026-09-08\review-the-latest-business-or-project\absolute_best_submission\final_submission")
-OUT = ROOT / "outputs"
+ROOT = Path(__file__).resolve().parent
+OUT = ROOT
 REPORT = ROOT / "Project 1 Weather Effects Final Report.docx"
 
 def read_csv(name):
